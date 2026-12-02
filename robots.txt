@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-USERNAME.github.io/anaheim-new-roof-cost/sitemap.xml
+Sitemap: https://anaheimroofingcontractor.github.io/anaheim-new-roof-cost/sitemap.xml
