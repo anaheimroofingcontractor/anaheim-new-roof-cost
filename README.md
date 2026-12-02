@@ -24,6 +24,9 @@ Project Structure
 
 - `index.html` – Main informational article
 - `README.md` – Repository documentation
+- `sitemap.xml` – Lists the published GitHub Pages URL to help search engines discover the page.
+- `robots.txt` – Provides crawling instructions for search engine bots and specifies the sitemap location.
+
 
 Disclaimer
 
